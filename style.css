@@ -1,0 +1,127 @@
+.n1{
+    background-color: rgb(124, 73, 73);
+    color: white;
+            border: 2px solid;
+    border-radius: 10px;
+}
+h1,h3,h4,h5{
+    text-align: center;
+}
+.n2{
+    background-color: rgb(143, 190, 232);
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+            border: 2px solid;
+    border-radius: 10px;
+}
+.hero{
+    background-color: rgb(180, 222, 245);
+    text-align: center;
+            border: 2px solid;
+    border-radius: 10px;
+}
+.about{
+    background-color: rgb(184, 243, 243);
+    text-align: center;
+        border: 2px solid;
+    border-radius: 10px;
+}
+.Skills{
+    text-align: center;
+}
+.n11{
+    display: flex;
+    justify-content: baseline;
+    gap: 2em;
+    padding: 10px;
+    padding-left: 33em;
+}
+a{
+    user-select: none;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s}
+
+a:hover {
+    color: rgb(0, 255, 0);
+}
+.skills-grid,Skills{
+    background-color: antiquewhite;
+    border-radius: 10px;
+    border-color: black;
+    border: 2px solid;
+}
+.n3{
+display: flex;
+justify-content: center;
+gap: 2em;
+background-color: rgb(224, 121, 121);
+border: 2px solid;
+}
+.projects{
+    text-align: center;
+    background-color: rgb(227, 210, 188);
+    border-radius: 10px;
+    border-color: rgb(255, 0, 0);
+    border: 2px solid;
+    justify-content: center;
+}
+.projects {
+  text-align: center; /* Centers the heading */
+}
+.pj {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  align-items: center;    /* Center horizontally */
+  justify-content: center;/* Center vertically if needed */
+}
+
+.pr {
+  margin: 10px 0; /* Add spacing between project items */
+}
+
+.pr{
+    text-align: center;
+    background-color: rgb(240, 120, 120);
+    height: fit-content;
+width: 20em;
+    padding: 10px;
+    justify-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border-color: black;
+    border: 2px solid;
+}
+.pr:hover{
+    transition: 0.4s;
+    box-shadow: 2px;
+    background-color: yellowgreen;
+    color: rgb(255, 251, 8);
+    box-shadow: 4pc;
+}
+.pj{
+    display: flex;
+}
+.contact{
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    border: 2px brown solid;
+    padding-bottom: 2em;
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+}
+.submit{
+    border: 2px;
+    padding: 1em;
+    border: 1px solid;
+    border-color: red;
+    border-radius: 10px;
+}
+.submit:hover{
+    transition: 0.5s;
+    background-color: rgb(243, 243, 141);
+}
